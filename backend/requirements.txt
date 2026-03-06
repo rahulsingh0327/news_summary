@@ -1,0 +1,9 @@
+fastapi
+pydantic
+yt-dlp
+openai
+python-dotenv
+gunicorn
+uvicorn
+resend
+python-jose
